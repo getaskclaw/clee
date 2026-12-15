@@ -1,0 +1,14 @@
+bin/
+web/node_modules/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.env
+*.env
+coverage.out
+autopub-test-*/
+autopub-hook-*/
+autopub-watch-*/
+autopub-pub-*/
+.DS_Store

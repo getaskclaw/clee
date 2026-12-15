@@ -1,0 +1,21 @@
+{
+  "name": "clee-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node e2e-regression.mjs"
+  },
+  "dependencies": {
+    "marked": "^15.0.7",
+    "solid-js": "^1.9.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vite-plugin-solid": "^2.11.2"
+  }
+}
